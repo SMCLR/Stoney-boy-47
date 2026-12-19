@@ -91,6 +91,8 @@
     border-bottom: 1px solid var(--line);
   }
   .topbar-right { display: flex; align-items: center; gap: var(--space-3); }
+  .topbar .date { white-space: nowrap; }
+  @media (max-width: 860px) { .topbar .date { display: none; } }
   .sound {
     appearance: none; background: none; border: 1px solid var(--line); border-radius: 2px;
     color: var(--text-muted); cursor: pointer;
